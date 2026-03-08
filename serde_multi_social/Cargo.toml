@@ -1,0 +1,15 @@
+[package]
+name = "serde_multi_social"
+version = "0.1.0"
+edition = "2021"
+
+[profile.release-lto]
+inherits = "release"
+lto = true
+codegen-units = 1
+
+[dependencies]
+serde_derive = "1"
+serde = "1"
+serde_json = "1"
+bincode = "1"
